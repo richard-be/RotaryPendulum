@@ -1,0 +1,26 @@
+{
+  "algorithm": "pid",
+  "contract": {
+    "profile": {
+      "hz": 50,
+      "max_accel": 50.0,
+      "arm_limit_deg": 100.0,
+      "arm_speed_limit": 6.0,
+      "history": 4,
+      "microsteps": 32,
+      "baud": 500000
+    },
+    "action_mode": "accel",
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97"
+  },
+  "arguments": {
+    "command": "hardware",
+    "algorithm": "pid",
+    "params": "configs/my_rig.json",
+    "config": "configs/pid_tuned.json",
+    "output": "runs/disturbance/slope",
+    "duration": 15.0,
+    "checkpoint": null,
+    "port": "/dev/cu.usbserial-A5069RR4"
+  }
+}

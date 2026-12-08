@@ -1,0 +1,8 @@
+{
+  "id": "lqr/nominal_upright",
+  "algorithm": "lqr",
+  "group": "nominal",
+  "start": "upright",
+  "seed": 0,
+  "duration": 15.0
+}

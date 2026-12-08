@@ -1,0 +1,29 @@
+[
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": false,
+    "balanced_fraction": 0.6706666666666666,
+    "longest_balance_s": 8.62,
+    "max_arm_deg": 50.404395118206914,
+    "final_theta_deg": 2.0840543114330674
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": false,
+    "balanced_fraction": 0.5066666666666667,
+    "longest_balance_s": 4.24,
+    "max_arm_deg": 47.878862037975885,
+    "final_theta_deg": -29.464039551651094
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": false,
+    "balanced_fraction": 0.7306666666666667,
+    "longest_balance_s": 9.94,
+    "max_arm_deg": 40.626251536772614,
+    "final_theta_deg": -1.139009992416066
+  }
+]

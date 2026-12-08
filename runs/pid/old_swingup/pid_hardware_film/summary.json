@@ -1,0 +1,11 @@
+[
+  {
+    "stop_reason": "RuntimeError: Command deadline missed",
+    "samples": 492,
+    "success": false,
+    "balanced_fraction": 0.32926829268292684,
+    "longest_balance_s": 0.92,
+    "max_arm_deg": 95.79375827926567,
+    "final_theta_deg": 1.9338228082837048
+  }
+]

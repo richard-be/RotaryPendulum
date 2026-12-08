@@ -1,0 +1,75 @@
+{
+  "profile": "drv8825_32",
+  "microsteps": 32,
+  "baud": 500000,
+  "results": [
+    {
+      "speed_rad_s": 1.5,
+      "accel_rad_s2": 25.0,
+      "cycles": 2,
+      "trace": "v1p5_a25.npz",
+      "passed": true,
+      "measured_peak_speed_rad_s": 2.4590535163879395,
+      "measured_max_abs_position_rad": 0.22776548564434052
+    },
+    {
+      "speed_rad_s": 1.5,
+      "accel_rad_s2": 50.0,
+      "cycles": 2,
+      "trace": "v1p5_a50.npz",
+      "passed": true,
+      "measured_peak_speed_rad_s": 3.0033888816833496,
+      "measured_max_abs_position_rad": 0.2042035311460495
+    },
+    {
+      "speed_rad_s": 2.5,
+      "accel_rad_s2": 25.0,
+      "cycles": 2,
+      "trace": "v2p5_a25.npz",
+      "passed": true,
+      "measured_peak_speed_rad_s": 3.196718454360962,
+      "measured_max_abs_position_rad": 0.408407062292099
+    },
+    {
+      "speed_rad_s": 2.5,
+      "accel_rad_s2": 50.0,
+      "cycles": 2,
+      "trace": "v2p5_a50.npz",
+      "passed": true,
+      "measured_peak_speed_rad_s": 4.143424034118652,
+      "measured_max_abs_position_rad": 0.3534291982650757
+    },
+    {
+      "speed_rad_s": 3.5,
+      "accel_rad_s2": 25.0,
+      "cycles": 2,
+      "trace": "v3p5_a25.npz",
+      "passed": true,
+      "measured_peak_speed_rad_s": 4.5157470703125,
+      "measured_max_abs_position_rad": 0.793252170085907
+    },
+    {
+      "speed_rad_s": 3.5,
+      "accel_rad_s2": 50.0,
+      "cycles": 2,
+      "trace": "v3p5_a50.npz",
+      "passed": true,
+      "measured_peak_speed_rad_s": 5.030918121337891,
+      "measured_max_abs_position_rad": 0.5281803011894226
+    }
+  ],
+  "complete": true,
+  "recommendation_source": {
+    "speed_rad_s": 3.5,
+    "accel_rad_s2": 50.0,
+    "cycles": 2,
+    "trace": "v3p5_a50.npz",
+    "passed": true,
+    "measured_peak_speed_rad_s": 5.030918121337891,
+    "measured_max_abs_position_rad": 0.5281803011894226
+  },
+  "validated_speed_rad_s": 3.5,
+  "recommended_speed_rad_s": 2.8000000000000003,
+  "validated_accel_rad_s2": 50.0,
+  "recommended_accel_rad_s2": 40.0
+}

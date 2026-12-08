@@ -1,0 +1,47 @@
+{
+  "algorithm": "lqr",
+  "contract": {
+    "profile": {
+      "hz": 50,
+      "max_accel": 50.0,
+      "arm_limit_deg": 100.0,
+      "arm_speed_limit": 6.0,
+      "history": 4,
+      "microsteps": 32,
+      "baud": 500000
+    },
+    "action_mode": "accel",
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97"
+  },
+  "arguments": {
+    "id": "lqr/nominal_hanging",
+    "algorithm": "lqr",
+    "group": "nominal",
+    "start": "hanging",
+    "seed": 0,
+    "duration": 15.0
+  },
+  "source_provenance": "../../manifest.json",
+  "effective_weights": {
+    "Q": [
+      20.0,
+      60.0,
+      1.0,
+      2.0
+    ],
+    "R": 0.05,
+    "Qf_multiplier": null
+  },
+  "initial_state": [
+    0.0,
+    -3.141592653589793,
+    0.0,
+    0.0
+  ],
+  "state_order": [
+    "arm",
+    "theta",
+    "arm_velocity",
+    "pendulum_velocity"
+  ]
+}

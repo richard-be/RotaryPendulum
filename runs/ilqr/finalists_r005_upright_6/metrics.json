@@ -1,0 +1,42 @@
+{
+  "stop_reason": "duration",
+  "samples": 1000,
+  "success": true,
+  "balanced_fraction": 1.0,
+  "longest_balance_s": 20.0,
+  "max_arm_deg": 17.817831110151552,
+  "final_theta_deg": 0.3551339997924995,
+  "rms_samples": 500,
+  "rms_window_s": [
+    10.0,
+    20.0
+  ],
+  "arm_rms_deg": 1.6856198529719588,
+  "pendulum_rms_deg": 0.37183643288222884,
+  "acceleration_rms_rad_s2": 6.1539386683069255,
+  "saturation_pct": 0.0,
+  "all_act_median_ms": 0.7982295355759561,
+  "all_act_p95_ms": 0.8578590059187263,
+  "all_act_max_ms": 12.701082974672318,
+  "balance_act_median_ms": 0.7982295355759561,
+  "balance_act_p95_ms": 0.8578590059187263,
+  "balance_act_max_ms": 12.701082974672318,
+  "act_over_20ms": 0,
+  "whole_run_saturation_pct": 0.2,
+  "case": {
+    "id": "ilqr/finalists_r005_upright_6",
+    "algorithm": "ilqr",
+    "group": "ilqr_finalists",
+    "start": "upright",
+    "seed": 6,
+    "duration": 20.0,
+    "Q": [
+      20.0,
+      60.0,
+      1.0,
+      2.0
+    ],
+    "R": 0.05,
+    "Qf_multiplier": 1.0
+  }
+}

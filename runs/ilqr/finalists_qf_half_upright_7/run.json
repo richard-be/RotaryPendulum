@@ -1,0 +1,55 @@
+{
+  "algorithm": "ilqr",
+  "contract": {
+    "profile": {
+      "hz": 50,
+      "max_accel": 50.0,
+      "arm_limit_deg": 100.0,
+      "arm_speed_limit": 6.0,
+      "history": 4,
+      "microsteps": 32,
+      "baud": 500000
+    },
+    "action_mode": "accel",
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97"
+  },
+  "arguments": {
+    "id": "ilqr/finalists_qf_half_upright_7",
+    "algorithm": "ilqr",
+    "group": "ilqr_finalists",
+    "start": "upright",
+    "seed": 7,
+    "duration": 20.0,
+    "Q": [
+      20.0,
+      60.0,
+      1.0,
+      2.0
+    ],
+    "R": 0.05,
+    "Qf_multiplier": 0.5
+  },
+  "source_provenance": "../../manifest.json",
+  "effective_weights": {
+    "Q": [
+      20.0,
+      60.0,
+      1.0,
+      2.0
+    ],
+    "R": 0.05,
+    "Qf_multiplier": 0.5
+  },
+  "initial_state": [
+    -0.04796039295471402,
+    0.2383282805817455,
+    0.0,
+    0.2756856902451935
+  ],
+  "state_order": [
+    "arm",
+    "theta",
+    "arm_velocity",
+    "pendulum_velocity"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ilqr/finalists_r010_perturbed_hanging_10",
+  "algorithm": "ilqr",
+  "group": "ilqr_finalists",
+  "start": "perturbed_hanging",
+  "seed": 10,
+  "duration": 20.0,
+  "Q": [
+    20.0,
+    60.0,
+    1.0,
+    2.0
+  ],
+  "R": 0.1,
+  "Qf_multiplier": 1.0
+}

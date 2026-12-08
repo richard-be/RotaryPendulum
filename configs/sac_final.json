@@ -1,0 +1,23 @@
+{
+    "params_path": "configs/my_rig.json",
+    "seed": 42,
+    "total_timesteps": 600000,
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "batch_size": 256,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "learning_starts": 1000,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "ent_coef": "auto",
+    "net_arch": [
+        256,
+        256
+    ],
+    "eval_freq": 10000,
+    "n_eval_episodes": 8,
+    "device": "auto",
+    "torch_threads": 1,
+    "verbose": 1
+}

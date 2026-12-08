@@ -1,0 +1,41 @@
+{
+  "stop_reason": "duration",
+  "samples": 750,
+  "success": true,
+  "balanced_fraction": 0.9706666666666667,
+  "longest_balance_s": 14.5,
+  "max_arm_deg": 24.127326121459593,
+  "final_theta_deg": -0.5025576962109807,
+  "rms_samples": 500,
+  "rms_window_s": [
+    5.0,
+    15.0
+  ],
+  "arm_rms_deg": 1.8022845509600436,
+  "pendulum_rms_deg": 0.3866932680630865,
+  "acceleration_rms_rad_s2": 7.080815923372446,
+  "saturation_pct": 0.0,
+  "all_act_median_ms": 0.00900006853044033,
+  "all_act_p95_ms": 0.009584007784724236,
+  "all_act_max_ms": 0.02416700590401888,
+  "balance_act_median_ms": 0.00895909033715725,
+  "balance_act_p95_ms": 0.009499955922365189,
+  "balance_act_max_ms": 0.011499971151351929,
+  "act_over_20ms": 0,
+  "whole_run_saturation_pct": 0.0,
+  "case": {
+    "id": "lqr/weights_1_upright_0",
+    "algorithm": "lqr",
+    "group": "lqr_weights",
+    "start": "upright",
+    "seed": 0,
+    "duration": 15.0,
+    "Q": [
+      20.0,
+      60.0,
+      1.0,
+      2.0
+    ],
+    "R": 0.05
+  }
+}

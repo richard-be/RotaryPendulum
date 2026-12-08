@@ -1,0 +1,15 @@
+{
+  "id": "lqr/weights_1_upright_2",
+  "algorithm": "lqr",
+  "group": "lqr_weights",
+  "start": "upright",
+  "seed": 2,
+  "duration": 15.0,
+  "Q": [
+    20.0,
+    60.0,
+    1.0,
+    2.0
+  ],
+  "R": 0.05
+}

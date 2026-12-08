@@ -1,0 +1,110 @@
+[
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000700000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 36.7,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000960000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 42.0,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000740000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 45.6,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000680000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 45.7,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000980000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 64.0,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000880000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 53.5,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 19,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000760000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 56.0,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 19,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000780000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 39.9,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 18,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000600000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 48.1,
+    "spin_loop_success": false,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000720000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 50.8,
+    "spin_loop_success": false,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_000620000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 67.5,
+    "spin_loop_success": false,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  },
+  {
+    "checkpoint": "runs/dqn/train/swingup_02/checkpoints/checkpoint_001000000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 68.1,
+    "spin_loop_success": false,
+    "hanging_30s_success": true,
+    "upright_success": 20,
+    "upright_episodes": 20
+  }
+]

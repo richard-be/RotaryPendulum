@@ -1,0 +1,16 @@
+{
+  "id": "ilqr/finalists_qf_half_upright_8",
+  "algorithm": "ilqr",
+  "group": "ilqr_finalists",
+  "start": "upright",
+  "seed": 8,
+  "duration": 20.0,
+  "Q": [
+    20.0,
+    60.0,
+    1.0,
+    2.0
+  ],
+  "R": 0.05,
+  "Qf_multiplier": 0.5
+}

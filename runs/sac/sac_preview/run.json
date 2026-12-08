@@ -1,0 +1,33 @@
+{
+  "algorithm": "sac",
+  "contract": {
+    "profile": {
+      "hz": 50,
+      "max_accel": 50.0,
+      "arm_limit_deg": 100.0,
+      "arm_speed_limit": 6.0,
+      "history": 4,
+      "microsteps": 32,
+      "baud": 500000
+    },
+    "action_mode": "accel",
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97"
+  },
+  "arguments": {
+    "command": "sim",
+    "algorithm": "sac",
+    "params": "configs/my_rig.json",
+    "config": "configs/sac_final.json",
+    "output": "runs/sac_preview",
+    "duration": 15.0,
+    "checkpoint": "/tmp/sac_preview.zip",
+    "start": "hanging",
+    "seed": 0,
+    "episodes": 3,
+    "render": false,
+    "gif": false,
+    "random_kicks": false,
+    "kick_interval": 3.0,
+    "kick_strength": 0.5
+  }
+}

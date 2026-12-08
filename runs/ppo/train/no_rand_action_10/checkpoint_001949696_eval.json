@@ -1,0 +1,33 @@
+{
+  "n_envs": 3,
+  "episodes_per_env": 5,
+  "total_episodes": 15,
+  "successes": 15,
+  "success_rate": 1.0,
+  "stop_reasons": {
+    "duration": 15
+  },
+  "metrics": {
+    "longest_balance_s": {
+      "mean": 13.579999999999764,
+      "std": 3.552713678800501e-15
+    },
+    "balanced_fraction": {
+      "mean": 0.9041278295605861,
+      "std": 2.220446049250313e-16
+    },
+    "max_arm_deg": {
+      "mean": 43.319022874794776,
+      "std": 0.0
+    },
+    "final_theta_deg": {
+      "mean": 0.22651186516581442,
+      "std": 2.7755575615628914e-17
+    },
+    "samples": {
+      "mean": 751.0,
+      "std": 0.0
+    }
+  },
+  "small_action_percentage": 4.660452729693741
+}

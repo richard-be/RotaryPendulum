@@ -1,0 +1,12 @@
+[
+  {
+    "stop_reason": "RuntimeError: Non-finite feedback",
+    "samples": 231,
+    "success": false,
+    "balanced_fraction": 0.3333333333333333,
+    "longest_balance_s": 0.9380000000019209,
+    "max_arm_deg": 99.50625296111275,
+    "final_theta_deg": 5.35082893677334,
+    "small_action_percentage": 4.329004329004329
+  }
+]

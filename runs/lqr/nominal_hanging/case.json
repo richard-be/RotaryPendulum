@@ -1,0 +1,8 @@
+{
+  "id": "lqr/nominal_hanging",
+  "algorithm": "lqr",
+  "group": "nominal",
+  "start": "hanging",
+  "seed": 0,
+  "duration": 15.0
+}

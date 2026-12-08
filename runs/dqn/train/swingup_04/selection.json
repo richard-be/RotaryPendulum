@@ -1,0 +1,11 @@
+[
+  {
+    "checkpoint": "runs/dqn/train/swingup_04/checkpoints/checkpoint_001280000.zip",
+    "hanging_success": true,
+    "hanging_max_arm_deg": 82.4,
+    "spin_loop_success": true,
+    "hanging_30s_success": true,
+    "upright_success": 19,
+    "upright_episodes": 20
+  }
+]

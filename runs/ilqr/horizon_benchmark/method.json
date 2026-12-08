@@ -1,0 +1,21 @@
+{
+  "Q": [
+    20.0,
+    60.0,
+    1.0,
+    2.0
+  ],
+  "Qf": [
+    20.0,
+    60.0,
+    1.0,
+    2.0
+  ],
+  "R": 0.1,
+  "optimizer_budget_ms": 10,
+  "warmup_calls_per_mode_per_horizon": 5,
+  "measured_calls_per_mode_per_horizon": 200,
+  "cold_rng_seed": 2026,
+  "warm_reference": "200 successive observations from upright LQR seed 2; optimizer commands not applied",
+  "scope": "optimizer only; no rendering, communication or real-time scheduling"
+}

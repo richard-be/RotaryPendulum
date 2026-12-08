@@ -1,0 +1,23 @@
+[
+  {
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97",
+    "recording": "free_run_1.npz",
+    "samples": 976,
+    "angle_rmse_rad": 0.5156607339536695,
+    "physical_parameters_refitted": false
+  },
+  {
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97",
+    "recording": "free_run_2.npz",
+    "samples": 1000,
+    "angle_rmse_rad": 0.3942073300699388,
+    "physical_parameters_refitted": false
+  },
+  {
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97",
+    "recording": "free_run_3.npz",
+    "samples": 997,
+    "angle_rmse_rad": 0.5480739728403198,
+    "physical_parameters_refitted": false
+  }
+]

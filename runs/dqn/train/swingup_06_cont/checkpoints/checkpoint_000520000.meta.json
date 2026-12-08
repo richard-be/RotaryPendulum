@@ -1,0 +1,94 @@
+{
+  "algorithm": "dqn",
+  "obs_dim": 24,
+  "action_mapping": [
+    -1.0,
+    -0.8,
+    -0.6,
+    -0.3999999999999999,
+    -0.19999999999999996,
+    0.0,
+    0.20000000000000018,
+    0.40000000000000013,
+    0.6000000000000001,
+    0.8,
+    1.0
+  ],
+  "contract": {
+    "profile": {
+      "hz": 50,
+      "max_accel": 50.0,
+      "arm_limit_deg": 100.0,
+      "arm_speed_limit": 6.0,
+      "history": 4,
+      "microsteps": 32,
+      "baud": 500000
+    },
+    "action_mode": "accel",
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97"
+  },
+  "dependencies": {
+    "torch": "2.14.1+cu130",
+    "stable_baselines3": "2.9.0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.4.6"
+  },
+  "config": {
+    "init_checkpoint": "runs/dqn/train/swingup_04/model.zip",
+    "total_steps": 1000000,
+    "n_actions": 11,
+    "gamma": 0.995,
+    "learning_rate": 1e-05,
+    "batch_size": 128,
+    "buffer_size": 500000,
+    "learning_starts": 20000,
+    "train_freq": 4,
+    "gradient_steps": 1,
+    "target_update_interval": 5000,
+    "exploration_initial_eps": 0.05,
+    "exploration_fraction": 0.1,
+    "exploration_final_eps": 0.05,
+    "net_arch": [
+      256,
+      256
+    ],
+    "terminate_on_spin_loop": false,
+    "verbosity": 0,
+    "eval_freq": 20000,
+    "n_eval_episodes": 6,
+    "domain_randomization": {
+      "envs_per_worker": 16,
+      "mass_std_percent": 1,
+      "com_std_percent": 5,
+      "inertia_std_percent": 10,
+      "viscous_friction_std_percent": 20,
+      "coulomb_friction_std_percent": 20,
+      "motor_tracking": {
+        "mean": 1.0,
+        "std": 0.2
+      },
+      "coupling_gain": {
+        "mean": 1.02,
+        "std": 0.2
+      },
+      "action_interval_ms": {
+        "values": [
+          15,
+          16,
+          31,
+          32,
+          47
+        ],
+        "probabilities": [
+          0.35,
+          0.35,
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    },
+    "seed": 1
+  },
+  "training_time_s": 2590.8238685131073
+}

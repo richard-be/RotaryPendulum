@@ -1,0 +1,4 @@
+starting values, upright: {'success_rate': 1.0, 'rms_arm_deg': 2.251383388628136, 'rms_theta_deg': 0.7377460774542317, 'saturated': 0.0, 'rms_cmd': 5.60311654293627, 'max_cmd': 20.09545561539393, 'worst_arm_deg': 99.82181042255439}
+winner, upright: {'success_rate': 1.0, 'rms_arm_deg': 1.6247833938505685, 'rms_theta_deg': 0.756314481730111, 'saturated': 0.0, 'rms_cmd': 8.863285860812322, 'max_cmd': 32.07081038771963, 'worst_arm_deg': 99.82181042255439}
+winner, upright new starts: {'success_rate': 1.0, 'rms_arm_deg': 1.6837552564637073, 'rms_theta_deg': 0.7573689320092201, 'saturated': 0.0, 'rms_cmd': 8.722567685192848, 'max_cmd': 34.464522864237324, 'worst_arm_deg': 95.5845283052374}
+winner, hanging: {'success_rate': 1.0, 'rms_arm_deg': 1.376179258265405, 'rms_theta_deg': 0.6155396104879743, 'saturated': 0.0, 'rms_cmd': 7.555554030142334, 'max_cmd': 22.778926389305692, 'worst_arm_deg': 50.46663804476193}

@@ -1,0 +1,11 @@
+[
+  {
+    "stop_reason": "RuntimeError: Firmware motor disabled or watchdog tripped",
+    "samples": 517,
+    "success": false,
+    "balanced_fraction": 0.8355899419729207,
+    "longest_balance_s": 8.64066954450027,
+    "max_arm_deg": 98.38125250291995,
+    "final_theta_deg": -1.6697986581933628
+  }
+]

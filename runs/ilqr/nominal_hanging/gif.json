@@ -1,0 +1,7 @@
+{
+  "resource": "resources/gifs/ilqr_hanging_sim.gif",
+  "source": "episode_000.npz",
+  "method": "render saved true-state trajectory; no policy rerun",
+  "every_control_ticks": 2,
+  "frame_duration_ms": 40
+}

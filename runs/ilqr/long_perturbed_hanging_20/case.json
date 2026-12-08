@@ -1,0 +1,8 @@
+{
+  "id": "ilqr/long_perturbed_hanging_20",
+  "algorithm": "ilqr",
+  "group": "ilqr_long",
+  "start": "perturbed_hanging",
+  "seed": 20,
+  "duration": 60.0
+}

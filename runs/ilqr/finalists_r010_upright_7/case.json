@@ -1,0 +1,16 @@
+{
+  "id": "ilqr/finalists_r010_upright_7",
+  "algorithm": "ilqr",
+  "group": "ilqr_finalists",
+  "start": "upright",
+  "seed": 7,
+  "duration": 20.0,
+  "Q": [
+    20.0,
+    60.0,
+    1.0,
+    2.0
+  ],
+  "R": 0.1,
+  "Qf_multiplier": 1.0
+}

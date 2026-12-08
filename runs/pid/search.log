@@ -1,0 +1,106 @@
+[ 0/100] kp= 373.0 kd= 30.0 ki=   0.0 ka= 10.0 kad= 10.0 -> success=1.00 rms_arm= 2.25 deg rms_theta= 0.74 deg saturated=0.00
+[ 1/100] kp= 487.0 kd= 33.6 ki=   0.0 ka= 17.6 kad= 14.9 -> success=0.90 rms_arm= 6.83 deg rms_theta= 4.27 deg saturated=0.05
+[ 2/100] kp= 335.8 kd= 32.2 ki=   0.0 ka= 15.9 kad= 16.4 -> success=0.00 rms_arm=41.73 deg rms_theta=66.15 deg saturated=0.42
+[ 3/100] kp= 342.3 kd= 25.5 ki=   0.0 ka=  9.3 kad= 18.8 -> success=0.00 rms_arm=42.22 deg rms_theta=69.13 deg saturated=0.34
+[ 4/100] kp= 454.6 kd= 38.6 ki=   0.0 ka= 10.5 kad=  6.9 -> success=1.00 rms_arm= 2.88 deg rms_theta= 0.32 deg saturated=0.00
+[ 5/100] kp= 433.3 kd= 24.5 ki=   0.0 ka= 17.1 kad= 13.7 -> success=0.00 rms_arm=47.09 deg rms_theta=63.61 deg saturated=0.40
+[ 6/100] kp= 483.0 kd= 31.8 ki=   0.0 ka= 19.5 kad= 18.2 -> success=0.00 rms_arm=45.70 deg rms_theta=63.44 deg saturated=0.42
+[ 7/100] kp= 488.2 kd= 29.1 ki=   0.0 ka= 10.9 kad=  3.7 -> success=1.00 rms_arm= 3.43 deg rms_theta= 0.28 deg saturated=0.00
+[ 8/100] kp= 347.4 kd= 29.1 ki=   0.0 ka= 15.7 kad= 19.4 -> success=0.00 rms_arm=39.33 deg rms_theta=67.30 deg saturated=0.36
+[ 9/100] kp= 382.3 kd= 26.8 ki=   0.0 ka= 11.0 kad=  6.2 -> success=1.00 rms_arm= 2.27 deg rms_theta= 0.42 deg saturated=0.00
+[10/100] kp= 342.6 kd= 25.9 ki=   0.0 ka=  6.9 kad= 14.4 -> success=0.00 rms_arm=44.52 deg rms_theta=65.90 deg saturated=0.35
+[11/100] kp= 406.5 kd= 35.5 ki=   0.0 ka= 14.9 kad=  8.3 -> success=1.00 rms_arm= 2.18 deg rms_theta= 0.42 deg saturated=0.00
+[12/100] kp= 502.1 kd= 41.1 ki=   0.0 ka=  9.6 kad=  7.9 -> success=1.00 rms_arm= 2.95 deg rms_theta= 0.32 deg saturated=0.00
+[13/100] kp= 464.1 kd= 27.1 ki=   0.0 ka=  6.4 kad=  3.1 -> success=1.00 rms_arm= 4.12 deg rms_theta= 0.28 deg saturated=0.00
+[14/100] kp= 490.3 kd= 37.9 ki=   0.0 ka= 15.0 kad= 16.3 -> success=1.00 rms_arm= 2.12 deg rms_theta= 0.85 deg saturated=0.00
+[15/100] kp= 411.4 kd= 31.6 ki=   0.0 ka=  5.4 kad=  4.9 -> success=1.00 rms_arm= 4.01 deg rms_theta= 0.32 deg saturated=0.00
+[16/100] kp= 460.6 kd= 32.8 ki=   0.0 ka= 12.6 kad= 16.0 -> success=0.00 rms_arm=46.37 deg rms_theta=56.03 deg saturated=0.43
+[17/100] kp= 452.4 kd= 33.8 ki=   0.0 ka= 12.5 kad=  8.2 -> success=1.00 rms_arm= 2.21 deg rms_theta= 0.37 deg saturated=0.00
+[18/100] kp= 324.0 kd= 24.1 ki=   0.0 ka=  6.6 kad=  9.9 -> success=0.00 rms_arm=46.27 deg rms_theta=50.08 deg saturated=0.31
+[19/100] kp= 507.6 kd= 30.7 ki=   0.0 ka=  4.0 kad=  7.8 -> success=1.00 rms_arm= 3.44 deg rms_theta= 0.35 deg saturated=0.00
+[20/100] kp= 375.5 kd= 30.8 ki=   0.0 ka= 12.5 kad= 16.3 -> success=0.00 rms_arm=45.55 deg rms_theta=61.55 deg saturated=0.41
+[21/100] kp= 459.6 kd= 31.6 ki=   0.0 ka= 16.8 kad=  5.8 -> success=1.00 rms_arm= 2.40 deg rms_theta= 0.34 deg saturated=0.00
+[22/100] kp= 322.5 kd= 19.4 ki=   0.0 ka= 15.3 kad= 10.9 -> success=0.00 rms_arm=46.54 deg rms_theta=65.77 deg saturated=0.31
+[23/100] kp= 348.7 kd= 26.6 ki=   0.0 ka=  5.6 kad= 14.8 -> success=0.00 rms_arm=46.85 deg rms_theta=64.13 deg saturated=0.36
+[24/100] kp= 408.5 kd= 28.5 ki=   0.0 ka=  8.1 kad= 13.7 -> success=0.00 rms_arm=48.91 deg rms_theta=56.06 deg saturated=0.41
+[25/100] kp= 390.0 kd= 22.9 ki=   0.0 ka=  5.0 kad= 19.4 -> success=0.00 rms_arm=39.55 deg rms_theta=69.12 deg saturated=0.34
+[26/100] kp= 522.3 kd= 40.3 ki=   0.0 ka=  7.5 kad= 19.5 -> success=0.55 rms_arm=23.97 deg rms_theta=19.43 deg saturated=0.16
+[27/100] kp= 488.3 kd= 38.7 ki=   0.0 ka= 10.6 kad=  7.6 -> success=1.00 rms_arm= 2.74 deg rms_theta= 0.32 deg saturated=0.00
+[28/100] kp= 336.2 kd= 31.2 ki=   0.0 ka= 10.7 kad=  6.4 -> success=1.00 rms_arm= 2.68 deg rms_theta= 0.47 deg saturated=0.00
+[29/100] kp= 378.1 kd= 29.7 ki=   0.0 ka=  6.0 kad= 17.6 -> success=0.00 rms_arm=43.53 deg rms_theta=68.02 deg saturated=0.38
+[30/100] kp= 483.1 kd= 38.5 ki=   0.0 ka= 10.3 kad= 13.7 -> success=1.00 rms_arm= 1.94 deg rms_theta= 0.49 deg saturated=0.00
+[31/100] kp= 440.3 kd= 34.7 ki=   0.0 ka=  4.4 kad= 10.1 -> success=1.00 rms_arm= 3.27 deg rms_theta= 0.40 deg saturated=0.00
+[32/100] kp= 326.0 kd= 24.9 ki=   0.0 ka=  8.6 kad=  5.5 -> success=1.00 rms_arm= 2.83 deg rms_theta= 0.55 deg saturated=0.00
+[33/100] kp= 337.5 kd= 27.0 ki=   0.0 ka=  5.9 kad= 18.7 -> success=0.00 rms_arm=36.40 deg rms_theta=69.66 deg saturated=0.34
+[34/100] kp= 439.6 kd= 29.5 ki=   0.0 ka= 13.0 kad=  3.4 -> success=1.00 rms_arm= 3.73 deg rms_theta= 0.33 deg saturated=0.00
+[35/100] kp= 535.8 kd= 36.8 ki=   0.0 ka= 16.3 kad=  4.4 -> success=1.00 rms_arm= 3.18 deg rms_theta= 0.29 deg saturated=0.00
+[36/100] kp= 417.6 kd= 30.7 ki=   0.0 ka= 18.9 kad= 12.7 -> success=1.00 rms_arm= 3.03 deg rms_theta= 1.65 deg saturated=0.00
+[37/100] kp= 414.6 kd= 26.9 ki=   0.0 ka=  8.6 kad= 11.9 -> success=0.00 rms_arm=47.81 deg rms_theta=53.62 deg saturated=0.43
+[38/100] kp= 406.9 kd= 22.6 ki=   0.0 ka= 17.0 kad= 18.2 -> success=0.00 rms_arm=47.33 deg rms_theta=65.92 deg saturated=0.38
+[39/100] kp= 344.6 kd= 27.1 ki=   0.0 ka=  4.8 kad= 14.4 -> success=0.00 rms_arm=47.07 deg rms_theta=64.43 deg saturated=0.38
+[40/100] kp= 372.9 kd= 30.5 ki=   0.0 ka= 15.4 kad= 16.1 -> success=0.00 rms_arm=44.94 deg rms_theta=63.01 deg saturated=0.40
+[41/100] kp= 338.4 kd= 31.6 ki=   0.0 ka=  6.9 kad=  3.6 -> success=1.00 rms_arm= 4.38 deg rms_theta= 0.38 deg saturated=0.00
+[42/100] kp= 433.4 kd= 29.6 ki=   0.0 ka= 17.1 kad= 16.7 -> success=0.00 rms_arm=45.60 deg rms_theta=65.60 deg saturated=0.40
+[43/100] kp= 380.4 kd= 35.5 ki=   0.0 ka=  7.9 kad= 11.8 -> success=1.00 rms_arm= 2.42 deg rms_theta= 0.58 deg saturated=0.00
+[44/100] kp= 367.7 kd= 34.2 ki=   0.0 ka=  5.8 kad=  3.8 -> success=1.00 rms_arm= 4.83 deg rms_theta= 0.33 deg saturated=0.00
+[45/100] kp= 406.0 kd= 38.0 ki=   0.0 ka= 18.2 kad= 15.7 -> success=0.90 rms_arm= 6.38 deg rms_theta= 6.84 deg saturated=0.05
+[46/100] kp= 517.5 kd= 43.7 ki=   0.0 ka= 11.8 kad=  8.4 -> success=1.00 rms_arm= 2.70 deg rms_theta= 0.32 deg saturated=0.00
+[47/100] kp= 486.5 kd= 37.6 ki=   0.0 ka=  9.4 kad=  4.6 -> success=1.00 rms_arm= 3.48 deg rms_theta= 0.29 deg saturated=0.00
+[48/100] kp= 480.1 kd= 30.0 ki=   0.0 ka= 18.9 kad=  7.1 -> success=1.00 rms_arm= 1.89 deg rms_theta= 0.38 deg saturated=0.00
+[49/100] kp= 341.2 kd= 30.6 ki=   0.0 ka=  5.6 kad=  6.0 -> success=1.00 rms_arm= 3.28 deg rms_theta= 0.42 deg saturated=0.00
+[50/100] kp= 443.9 kd= 38.8 ki=   0.0 ka=  6.3 kad=  8.3 -> success=1.00 rms_arm= 3.19 deg rms_theta= 0.34 deg saturated=0.00
+[51/100] kp= 487.9 kd= 43.3 ki=   0.0 ka= 11.5 kad=  5.4 -> success=1.00 rms_arm= 3.55 deg rms_theta= 0.31 deg saturated=0.00
+[52/100] kp= 320.9 kd= 21.1 ki=   0.0 ka=  5.2 kad= 14.5 -> success=0.00 rms_arm=44.31 deg rms_theta=67.02 deg saturated=0.32
+[53/100] kp= 341.1 kd= 26.2 ki=   0.0 ka= 14.8 kad= 12.9 -> success=0.00 rms_arm=41.86 deg rms_theta=64.33 deg saturated=0.34
+[54/100] kp= 356.3 kd= 31.4 ki=   0.0 ka= 15.2 kad= 15.6 -> success=0.00 rms_arm=43.20 deg rms_theta=63.55 deg saturated=0.37
+[55/100] kp= 342.8 kd= 21.0 ki=   0.0 ka= 18.8 kad=  9.8 -> success=0.00 rms_arm=44.05 deg rms_theta=65.38 deg saturated=0.29
+[56/100] kp= 377.0 kd= 28.3 ki=   0.0 ka= 14.3 kad= 19.2 -> success=0.00 rms_arm=40.83 deg rms_theta=68.64 deg saturated=0.35
+[57/100] kp= 374.0 kd= 34.6 ki=   0.0 ka=  3.4 kad= 12.4 -> success=1.00 rms_arm= 4.55 deg rms_theta= 0.71 deg saturated=0.00
+[58/100] kp= 452.2 kd= 26.0 ki=   0.0 ka=  5.4 kad= 10.1 -> success=0.00 rms_arm=49.80 deg rms_theta=53.60 deg saturated=0.47
+[59/100] kp= 537.9 kd= 39.1 ki=   0.0 ka= 18.9 kad= 16.7 -> success=1.00 rms_arm= 1.62 deg rms_theta= 0.76 deg saturated=0.00
+[60/100] kp= 413.3 kd= 35.2 ki=   0.0 ka=  3.3 kad=  4.9 -> success=1.00 rms_arm= 4.82 deg rms_theta= 0.30 deg saturated=0.00
+[61/100] kp= 501.3 kd= 40.9 ki=   0.0 ka=  7.0 kad= 12.0 -> success=1.00 rms_arm= 2.37 deg rms_theta= 0.38 deg saturated=0.00
+[62/100] kp= 445.5 kd= 38.7 ki=   0.0 ka= 13.3 kad= 10.0 -> success=1.00 rms_arm= 2.14 deg rms_theta= 0.38 deg saturated=0.00
+[63/100] kp= 392.6 kd= 28.3 ki=   0.0 ka= 14.1 kad= 17.7 -> success=0.00 rms_arm=41.14 deg rms_theta=67.76 deg saturated=0.37
+[64/100] kp= 410.2 kd= 26.4 ki=   0.0 ka=  7.0 kad= 15.7 -> success=0.00 rms_arm=48.08 deg rms_theta=65.08 deg saturated=0.36
+[65/100] kp= 498.0 kd= 27.9 ki=   0.0 ka=  4.1 kad= 13.1 -> success=0.00 rms_arm=49.07 deg rms_theta=62.28 deg saturated=0.44
+[66/100] kp= 345.8 kd= 30.9 ki=   0.0 ka=  8.3 kad=  5.4 -> success=1.00 rms_arm= 3.00 deg rms_theta= 0.41 deg saturated=0.00
+[67/100] kp= 525.6 kd= 30.2 ki=   0.0 ka=  7.8 kad=  5.6 -> success=1.00 rms_arm= 3.03 deg rms_theta= 0.30 deg saturated=0.00
+[68/100] kp= 339.8 kd= 19.4 ki=   0.0 ka=  3.9 kad=  6.0 -> success=0.60 rms_arm=20.58 deg rms_theta=18.83 deg saturated=0.15
+[69/100] kp= 328.1 kd= 26.4 ki=   0.0 ka= 14.6 kad=  9.7 -> success=0.00 rms_arm=29.35 deg rms_theta=32.73 deg saturated=0.16
+[70/100] kp= 380.6 kd= 28.7 ki=   0.0 ka= 17.9 kad= 17.5 -> success=0.00 rms_arm=42.19 deg rms_theta=69.11 deg saturated=0.37
+[71/100] kp= 326.3 kd= 20.8 ki=   0.0 ka=  7.0 kad=  7.2 -> success=0.00 rms_arm=43.82 deg rms_theta=45.45 deg saturated=0.31
+[72/100] kp= 437.2 kd= 30.6 ki=   0.0 ka=  3.8 kad=  9.4 -> success=1.00 rms_arm= 3.30 deg rms_theta= 0.47 deg saturated=0.00
+[73/100] kp= 426.1 kd= 24.8 ki=   0.0 ka= 17.2 kad=  3.9 -> success=1.00 rms_arm= 2.80 deg rms_theta= 0.37 deg saturated=0.00
+[74/100] kp= 526.7 kd= 28.9 ki=   0.0 ka= 17.3 kad= 18.3 -> success=0.00 rms_arm=49.71 deg rms_theta=63.74 deg saturated=0.44
+[75/100] kp= 541.6 kd= 43.3 ki=   0.0 ka= 16.3 kad= 13.9 -> success=1.00 rms_arm= 1.80 deg rms_theta= 0.42 deg saturated=0.00
+[76/100] kp= 488.3 kd= 28.1 ki=   0.0 ka= 12.1 kad= 11.7 -> success=0.00 rms_arm=47.71 deg rms_theta=59.24 deg saturated=0.45
+[77/100] kp= 508.7 kd= 35.1 ki=   0.0 ka=  9.5 kad= 13.9 -> success=0.85 rms_arm= 8.83 deg rms_theta= 5.76 deg saturated=0.12
+[78/100] kp= 369.9 kd= 22.7 ki=   0.0 ka= 11.1 kad= 10.1 -> success=0.00 rms_arm=46.29 deg rms_theta=63.56 deg saturated=0.36
+[79/100] kp= 362.9 kd= 25.6 ki=   0.0 ka=  9.2 kad=  8.6 -> success=1.00 rms_arm= 2.52 deg rms_theta= 0.91 deg saturated=0.00
+[80/100] kp= 393.8 kd= 32.4 ki=   0.0 ka=  8.0 kad= 19.1 -> success=0.00 rms_arm=43.92 deg rms_theta=65.44 deg saturated=0.39
+[81/100] kp= 524.4 kd= 36.2 ki=   0.0 ka=  8.6 kad= 12.1 -> success=1.00 rms_arm= 2.40 deg rms_theta= 0.45 deg saturated=0.00
+[82/100] kp= 506.4 kd= 38.5 ki=   0.0 ka= 16.7 kad= 12.1 -> success=1.00 rms_arm= 1.76 deg rms_theta= 0.43 deg saturated=0.00
+[83/100] kp= 452.0 kd= 29.2 ki=   0.0 ka= 15.5 kad=  6.4 -> success=1.00 rms_arm= 2.13 deg rms_theta= 0.37 deg saturated=0.00
+[84/100] kp= 467.1 kd= 40.0 ki=   0.0 ka=  5.2 kad= 13.4 -> success=1.00 rms_arm= 3.11 deg rms_theta= 0.44 deg saturated=0.00
+[85/100] kp= 336.0 kd= 28.8 ki=   0.0 ka=  4.4 kad= 18.9 -> success=0.00 rms_arm=40.16 deg rms_theta=66.62 deg saturated=0.34
+[86/100] kp= 344.1 kd= 32.6 ki=   0.0 ka= 16.6 kad= 13.1 -> success=0.00 rms_arm=38.98 deg rms_theta=60.77 deg saturated=0.39
+[87/100] kp= 489.2 kd= 40.2 ki=   0.0 ka= 19.1 kad=  7.3 -> success=1.00 rms_arm= 2.18 deg rms_theta= 0.33 deg saturated=0.00
+[88/100] kp= 441.7 kd= 25.4 ki=   0.0 ka= 13.5 kad=  5.9 -> success=1.00 rms_arm= 2.06 deg rms_theta= 0.40 deg saturated=0.00
+[89/100] kp= 435.7 kd= 33.1 ki=   0.0 ka= 10.9 kad= 11.9 -> success=1.00 rms_arm= 2.03 deg rms_theta= 0.60 deg saturated=0.00
+[90/100] kp= 484.5 kd= 40.0 ki=   0.0 ka= 11.4 kad= 13.2 -> success=1.00 rms_arm= 1.96 deg rms_theta= 0.43 deg saturated=0.00
+[91/100] kp= 528.4 kd= 29.4 ki=   0.0 ka=  5.0 kad=  4.5 -> success=1.00 rms_arm= 4.18 deg rms_theta= 0.28 deg saturated=0.00
+[92/100] kp= 458.0 kd= 31.7 ki=   0.0 ka= 16.2 kad= 14.4 -> success=0.00 rms_arm=40.50 deg rms_theta=49.44 deg saturated=0.38
+[93/100] kp= 383.9 kd= 34.9 ki=   0.0 ka= 16.0 kad=  7.6 -> success=1.00 rms_arm= 2.33 deg rms_theta= 0.44 deg saturated=0.00
+[94/100] kp= 390.5 kd= 26.4 ki=   0.0 ka=  5.7 kad=  5.5 -> success=1.00 rms_arm= 3.09 deg rms_theta= 0.38 deg saturated=0.00
+[95/100] kp= 529.7 kd= 35.6 ki=   0.0 ka=  9.5 kad= 15.4 -> success=0.95 rms_arm= 6.27 deg rms_theta= 3.90 deg saturated=0.03
+[96/100] kp= 432.9 kd= 39.1 ki=   0.0 ka= 16.3 kad= 11.1 -> success=1.00 rms_arm= 1.94 deg rms_theta= 0.44 deg saturated=0.00
+[97/100] kp= 393.1 kd= 37.0 ki=   0.0 ka= 15.2 kad= 19.2 -> success=0.00 rms_arm=42.06 deg rms_theta=68.02 deg saturated=0.42
+[98/100] kp= 340.4 kd= 30.8 ki=   0.0 ka= 13.8 kad=  5.1 -> success=1.00 rms_arm= 3.30 deg rms_theta= 0.50 deg saturated=0.00
+[99/100] kp= 441.3 kd= 35.4 ki=   0.0 ka=  3.2 kad= 10.7 -> success=1.00 rms_arm= 4.20 deg rms_theta= 0.41 deg saturated=0.00
+[100/100] kp= 500.3 kd= 31.5 ki=   0.0 ka= 10.8 kad= 10.5 -> success=1.00 rms_arm= 1.84 deg rms_theta= 0.50 deg saturated=0.00
+
+best gains: {'kp': 537.9450743001713, 'kd': 39.08758838162577, 'ki': 0.0, 'ka': 18.861394767203592, 'kad': 16.674135565420503}
+fresh upright seeds: {'success_rate': 1.0, 'rms_arm_deg': 1.6837552564637073, 'rms_theta_deg': 0.7573689320092201, 'saturated': 0.0, 'rms_cmd': 8.722567685192848, 'max_cmd': 34.464522864237324, 'worst_arm_deg': 95.5845283052374}
+hanging start: {'success_rate': 1.0, 'rms_arm_deg': 1.376179258265405, 'rms_theta_deg': 0.6155396104879743, 'saturated': 0.0, 'rms_cmd': 7.555554030142334, 'max_cmd': 22.778926389305692, 'worst_arm_deg': 50.46663804476193}
+saved runs/pid/pid_tuned/candidates.csv, runs/pid/pid_tuned/best.json and configs/pid_tuned.json

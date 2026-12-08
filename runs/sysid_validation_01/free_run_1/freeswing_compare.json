@@ -1,0 +1,7 @@
+{
+  "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97",
+  "recording": "free_run_1.npz",
+  "samples": 1000,
+  "angle_rmse_rad": 0.4005947220153089,
+  "physical_parameters_refitted": false
+}

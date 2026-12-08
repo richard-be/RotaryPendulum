@@ -1,0 +1,110 @@
+{
+  "pendulum": {
+    "derived": {
+      "coulomb_friction_N_m": 2.742714246701999e-05,
+      "inertia_measured_kg_m2": 4.598477645314345e-05,
+      "inertia_predicted_kg_m2": 4.4473999999999995e-05,
+      "viscous_friction_N_m_s": 7.888457330375174e-06
+    },
+    "fit": {
+      "decay_constant_s_inv": 0.08868616866455879,
+      "decay_constant_s_inv_all_runs": [
+        0.08868616866455879,
+        0.0776417946028962,
+        0.10353592771459894
+      ],
+      "decay_constant_s_inv_stdev": 0.010609218590267795,
+      "decay_constant_visc_only_s_inv": 0.14246631695867873,
+      "delta_c_per_half_cycle_rad": 0.007831470907186113,
+      "delta_c_per_half_cycle_rad_all_runs": [
+        0.007831470907186113,
+        0.008055456649273585,
+        0.0035666853987079165
+      ],
+      "delta_c_per_half_cycle_rad_stdev": 0.0020652584553321643,
+      "envelope_rmse_combined_rad": 0.0067528755141931926,
+      "envelope_rmse_visc_only_rad": 0.045115107966897244,
+      "initial_amplitude_rad": 1.0422337337936105,
+      "mean_pair_amplitude_rad": 0.5557617658843336,
+      "median_run_index": 1,
+      "n_extrema_used": 39,
+      "n_runs": 3,
+      "omega_d_rad_s": 12.081934635069299,
+      "omega_d_rad_s_all_runs": [
+        12.083053454347429,
+        12.081934635069299,
+        12.057724387004832
+      ],
+      "omega_d_rad_s_stdev": 0.01168545877179518,
+      "omega_n_rad_s": 12.082184106127347,
+      "omega_n_rad_s_all_runs": [
+        12.083378915565369,
+        12.082184106127347,
+        12.058168894210214
+      ],
+      "omega_n_rad_s_stdev": 0.011612747544283623,
+      "omega_n_small_amp_rad_s": 12.34174502355224,
+      "omega_n_small_amp_rad_s_all_runs": [
+        12.332759528211295,
+        12.356420538542027,
+        12.34174502355224
+      ],
+      "omega_n_small_amp_rad_s_stdev": 0.009752226393146416,
+      "period_s": 0.5200479473661337,
+      "period_s_all_runs": [
+        0.5199997940023119,
+        0.5200479473661337,
+        0.5210921319408549
+      ],
+      "period_s_stdev": 0.0005039667476369075,
+      "r_per_half_cycle": 0.9772054184720899,
+      "r_per_half_cycle_all_runs": [
+        0.9772054184720899,
+        0.9800136998695276,
+        0.9733847205921252
+      ],
+      "r_per_half_cycle_stdev": 0.002716769792672314,
+      "rest_angle_rad": -0.005549515940248966,
+      "small_amp_period_s": 0.5091002362461009,
+      "small_amp_period_s_all_runs": [
+        0.509471160351967,
+        0.5084955863699472,
+        0.5091002362461009
+      ],
+      "small_amp_period_s_stdev": 0.0004020683689014143,
+      "zeta": 0.007339517305901621,
+      "zeta_all_runs": [
+        0.007339517305901621,
+        0.006426139009380019,
+        0.00858637232758551
+      ],
+      "zeta_stdev": 0.0008854073354325637
+    }
+  },
+  "run_meta": {
+    "collected_at": "2026-10-15T11:02:29",
+    "firmware": "LowLevelServer.ino",
+    "fitted_at": "2026-10-15T11:04:58",
+    "hanging_zero_rad": 0.0,
+    "in_dir": "/Users/ole/Documents/Repositories/RPL-hw1-group04/runs/sysid_train_01",
+    "method": "original_peak_envelope_and_CAD_friction",
+    "n_free_swing_runs": 3,
+    "pendulum_com_m": 0.051,
+    "pendulum_total_mass_kg": 0.014,
+    "training_sources": [
+      {
+        "file": "free_run_1.npz",
+        "sha256": "fd4a5fc1585b1ab44506e56541b2bd973f8df62403152464e03637ff78e43d5f"
+      },
+      {
+        "file": "free_run_2.npz",
+        "sha256": "402f6fc15c10435a9d156ccc3310ab00965f7cf58bf93bd4d6bf57b9b4476197"
+      },
+      {
+        "file": "free_run_3.npz",
+        "sha256": "57eac5b8e923c774a8191502e7a60be5ead675949eff2350aa0db5105c827296"
+      }
+    ],
+    "wizard_version": "2026-05-20"
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 0.884,
+    "longest_balance_s": 13.26,
+    "max_arm_deg": 95.39908351336949,
+    "final_theta_deg": 0.3310613104617557
+  }
+]

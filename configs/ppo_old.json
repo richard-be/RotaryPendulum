@@ -1,0 +1,23 @@
+{
+  "seed": 0,
+  "total_steps": 10000,
+  "learning_rate": 0.0003,
+  "verbosity": 1,
+  "terminate_on_spin_loop": false,
+  "domain_randomization": {
+    "envs_per_worker": 2,
+    "mass_std_percent": 0,
+    "com_std_percent": 0,
+    "inertia_std_percent": 0,
+    "viscous_friction_std_percent": 0,
+    "coulomb_friction_std_percent": 0,
+    "motor_tracking": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "coupling_gain": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  }
+}

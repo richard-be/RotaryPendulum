@@ -1,0 +1,54 @@
+{
+  "algorithm": "lqr",
+  "contract": {
+    "profile": {
+      "hz": 50,
+      "max_accel": 50.0,
+      "arm_limit_deg": 100.0,
+      "arm_speed_limit": 6.0,
+      "history": 4,
+      "microsteps": 32,
+      "baud": 500000
+    },
+    "action_mode": "accel",
+    "params_sha256": "e2b6b2896ebe4ee0c88054e18ce6dde77e3bc36d572fd447611b7cc3a2332b97"
+  },
+  "arguments": {
+    "id": "lqr/weights_3_upright_0",
+    "algorithm": "lqr",
+    "group": "lqr_weights",
+    "start": "upright",
+    "seed": 0,
+    "duration": 15.0,
+    "Q": [
+      4,
+      100,
+      1,
+      2
+    ],
+    "R": 1.0
+  },
+  "source_provenance": "../../manifest.json",
+  "effective_weights": {
+    "Q": [
+      4,
+      100,
+      1,
+      2
+    ],
+    "R": 1.0,
+    "Qf_multiplier": null
+  },
+  "initial_state": [
+    -0.08438184602429222,
+    -0.13812797174167768,
+    0.0,
+    -0.4590264760638053
+  ],
+  "state_order": [
+    "arm",
+    "theta",
+    "arm_velocity",
+    "pendulum_velocity"
+  ]
+}

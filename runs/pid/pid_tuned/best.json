@@ -1,0 +1,35 @@
+{
+  "gains": {
+    "kp": 537.9450743001713,
+    "kd": 39.08758838162577,
+    "ki": 0.0,
+    "ka": 18.861394767203592,
+    "kad": 16.674135565420503
+  },
+  "integral": false,
+  "tune": {
+    "success_rate": 1.0,
+    "rms_arm_deg": 1.6247833938505685,
+    "rms_theta_deg": 0.756314481730111,
+    "saturated": 0.0,
+    "worst_arm_deg": 99.82181042255439
+  },
+  "test_upright_fresh_seeds": {
+    "success_rate": 1.0,
+    "rms_arm_deg": 1.6837552564637073,
+    "rms_theta_deg": 0.7573689320092201,
+    "saturated": 0.0,
+    "rms_cmd": 8.722567685192848,
+    "max_cmd": 34.464522864237324,
+    "worst_arm_deg": 95.5845283052374
+  },
+  "test_hanging": {
+    "success_rate": 1.0,
+    "rms_arm_deg": 1.376179258265405,
+    "rms_theta_deg": 0.6155396104879743,
+    "saturated": 0.0,
+    "rms_cmd": 7.555554030142334,
+    "max_cmd": 22.778926389305692,
+    "worst_arm_deg": 50.46663804476193
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "seed": 0,
+    "total_steps": 1000000,
+    "n_actions": 11,
+
+    "gamma": 0.995,
+    "learning_rate": 0.0001,
+    "batch_size": 128,
+    "buffer_size": 500000, 
+    "learning_starts": 10000,
+    "train_freq": 4,
+    "gradient_steps": 1,
+    "target_update_interval": 5000,
+    "exploration_fraction": 0.2,
+    "exploration_final_eps": 0.05,
+    "net_arch": [256, 256],
+
+    "terminate_on_spin_loop": false,
+    "verbosity": 0, 
+
+    "eval_freq": 20000,
+    "n_eval_episodes": 6
+}

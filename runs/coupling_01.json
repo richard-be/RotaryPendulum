@@ -1,0 +1,185 @@
+{
+  "source_dir": "runs/envelope_01",
+  "trace_files": [
+    "v1p5_a25.npz"
+  ],
+  "hardware_profile": "drv8825_32",
+  "fixed_terms": {
+    "gravity_w2_s_2": 152.3186702263765,
+    "viscous_damping_s_1": 0.17154497507263472,
+    "arm_length_m": 0.065,
+    "unit_sim_geometric_coupling": 1.0092470504296098,
+    "tip_mass": {}
+  },
+  "selected_window_max_samples": 7,
+  "selected_fit": {
+    "savgol_window_max_samples": 7,
+    "global_fit": {
+      "tangential_coupling": -1.0270586948887037,
+      "centrifugal_coupling": -11.76324932749401,
+      "constant_bias_rad_s2": -1.943623732102324,
+      "r2": 0.7813000546341574,
+      "samples_used": 59,
+      "sim_coupling_gain": 1.0176484483670396
+    },
+    "positive_accel_fit": {
+      "tangential_coupling": -1.397225350562478,
+      "centrifugal_coupling": 29.26601457117582,
+      "constant_bias_rad_s2": 8.870210246900198,
+      "r2": 0.07104074091339319,
+      "samples_used": 27,
+      "sim_coupling_gain": 1.3844235164895613
+    },
+    "negative_accel_fit": {
+      "tangential_coupling": -0.8068025176840673,
+      "centrifugal_coupling": -13.048692689876681,
+      "constant_bias_rad_s2": 3.5139469439192785,
+      "r2": 0.3355037637250222,
+      "samples_used": 32,
+      "sim_coupling_gain": 0.7994103300481609
+    },
+    "directional_half_range_fraction": 0.2678835605414248
+  },
+  "window_sensitivity": [
+    {
+      "savgol_window_max_samples": 5,
+      "global_fit": {
+        "tangential_coupling": -1.0744230085516675,
+        "centrifugal_coupling": -29.556687869109677,
+        "constant_bias_rad_s2": -3.1168684206610853,
+        "r2": 0.27897030166283043,
+        "samples_used": 67,
+        "sim_coupling_gain": 1.064578794750318
+      },
+      "positive_accel_fit": {
+        "tangential_coupling": -3.0773526668297158,
+        "centrifugal_coupling": 77.12998181225082,
+        "constant_bias_rad_s2": 51.88310112901047,
+        "r2": 0.09931592539234468,
+        "samples_used": 31,
+        "sim_coupling_gain": 3.0491569586651432
+      },
+      "negative_accel_fit": {
+        "tangential_coupling": -1.0575038625591884,
+        "centrifugal_coupling": -25.057547145641987,
+        "constant_bias_rad_s2": -3.3676813964195973,
+        "r2": 0.10973895385740018,
+        "samples_used": 36,
+        "sim_coupling_gain": 1.0478146674880415
+      },
+      "directional_half_range_fraction": 0.48849308069439684
+    },
+    {
+      "savgol_window_max_samples": 7,
+      "global_fit": {
+        "tangential_coupling": -1.0270586948887037,
+        "centrifugal_coupling": -11.76324932749401,
+        "constant_bias_rad_s2": -1.943623732102324,
+        "r2": 0.7813000546341574,
+        "samples_used": 59,
+        "sim_coupling_gain": 1.0176484483670396
+      },
+      "positive_accel_fit": {
+        "tangential_coupling": -1.397225350562478,
+        "centrifugal_coupling": 29.26601457117582,
+        "constant_bias_rad_s2": 8.870210246900198,
+        "r2": 0.07104074091339319,
+        "samples_used": 27,
+        "sim_coupling_gain": 1.3844235164895613
+      },
+      "negative_accel_fit": {
+        "tangential_coupling": -0.8068025176840673,
+        "centrifugal_coupling": -13.048692689876681,
+        "constant_bias_rad_s2": 3.5139469439192785,
+        "r2": 0.3355037637250222,
+        "samples_used": 32,
+        "sim_coupling_gain": 0.7994103300481609
+      },
+      "directional_half_range_fraction": 0.2678835605414248
+    },
+    {
+      "savgol_window_max_samples": 9,
+      "global_fit": {
+        "tangential_coupling": -0.9931857046443677,
+        "centrifugal_coupling": -12.808941128681917,
+        "constant_bias_rad_s2": -1.255320781667263,
+        "r2": 0.870065082920798,
+        "samples_used": 51,
+        "sim_coupling_gain": 0.9840858134998708
+      },
+      "positive_accel_fit": {
+        "tangential_coupling": -2.4794416009771436,
+        "centrifugal_coupling": 51.064668098386704,
+        "constant_bias_rad_s2": 37.48319945658568,
+        "r2": 0.19417215459829817,
+        "samples_used": 23,
+        "sim_coupling_gain": 2.4567241488808027
+      },
+      "negative_accel_fit": {
+        "tangential_coupling": -0.9551708686570795,
+        "centrifugal_coupling": -12.13326362754671,
+        "constant_bias_rad_s2": -0.32747905999668064,
+        "r2": 0.26980343577474675,
+        "samples_used": 28,
+        "sim_coupling_gain": 0.9464192818304383
+      },
+      "directional_half_range_fraction": 0.4437970064443384
+    },
+    {
+      "savgol_window_max_samples": 11,
+      "global_fit": {
+        "tangential_coupling": -1.0023916669539004,
+        "centrifugal_coupling": -18.26312999325269,
+        "constant_bias_rad_s2": -1.6227456585154105,
+        "r2": 0.8774601462484418,
+        "samples_used": 43,
+        "sim_coupling_gain": 0.9932074277821359
+      },
+      "positive_accel_fit": {
+        "tangential_coupling": -4.112895383488904,
+        "centrifugal_coupling": 133.10955586566936,
+        "constant_bias_rad_s2": 79.2815675320677,
+        "r2": 0.18973475903075043,
+        "samples_used": 19,
+        "sim_coupling_gain": 4.075211695429927
+      },
+      "negative_accel_fit": {
+        "tangential_coupling": -0.9470136861906274,
+        "centrifugal_coupling": -20.563516033481807,
+        "constant_bias_rad_s2": -0.574830536914646,
+        "r2": 0.29595832294142765,
+        "samples_used": 24,
+        "sim_coupling_gain": 0.9383368381284927
+      },
+      "directional_half_range_fraction": 0.6256795633481191
+    },
+    {
+      "savgol_window_max_samples": 15,
+      "global_fit": {
+        "tangential_coupling": -0.9339059804002504,
+        "centrifugal_coupling": -15.060224550896006,
+        "constant_bias_rad_s2": 0.3979506396050455,
+        "r2": 0.9841619542026224,
+        "samples_used": 27,
+        "sim_coupling_gain": 0.9253492294108874
+      },
+      "positive_accel_fit": {
+        "tangential_coupling": -3.474735812786708,
+        "centrifugal_coupling": 117.99289005176578,
+        "constant_bias_rad_s2": 65.54735055830831,
+        "r2": 0.43901201597677353,
+        "samples_used": 11,
+        "sim_coupling_gain": 3.4428991507159767
+      },
+      "negative_accel_fit": {
+        "tangential_coupling": -0.934374520467607,
+        "centrifugal_coupling": -15.700764557062138,
+        "constant_bias_rad_s2": 0.31378665606188244,
+        "r2": 0.3429328735452013,
+        "samples_used": 16,
+        "sim_coupling_gain": 0.9258134765614311
+      },
+      "directional_half_range_fraction": 0.5761618785448013
+    }
+  ]
+}

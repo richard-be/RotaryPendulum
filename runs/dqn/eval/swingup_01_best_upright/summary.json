@@ -1,0 +1,272 @@
+[
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 24.65827663466737,
+    "final_theta_deg": 0.14363176633841457
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 46,
+    "success": false,
+    "balanced_fraction": 0.0,
+    "longest_balance_s": 0.0,
+    "max_arm_deg": 102.75138034590579,
+    "final_theta_deg": 161.67939205604753
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 23.484802298527587,
+    "final_theta_deg": -0.044679091417283955
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 40.213273944441205,
+    "final_theta_deg": -0.3033292901108497
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 100,
+    "success": false,
+    "balanced_fraction": 0.17,
+    "longest_balance_s": 0.24,
+    "max_arm_deg": 102.66398483800563,
+    "final_theta_deg": 67.13457987087665
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 34,
+    "success": false,
+    "balanced_fraction": 0.029411764705882353,
+    "longest_balance_s": 0.02,
+    "max_arm_deg": 101.71584427402362,
+    "final_theta_deg": -103.01047225834093
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 25.442665327250268,
+    "final_theta_deg": -0.13772093203155936
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 53,
+    "success": false,
+    "balanced_fraction": 0.20754716981132076,
+    "longest_balance_s": 0.22,
+    "max_arm_deg": 105.1437029731606,
+    "final_theta_deg": -163.53633669995293
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 66.02332648467625,
+    "final_theta_deg": -0.23639960078662292
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 30.02423005877442,
+    "final_theta_deg": 0.5467099957214008
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 26.03082201053414,
+    "final_theta_deg": 0.09188306742720949
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 21.51958980497902,
+    "final_theta_deg": 0.036772288392070175
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 41.877357666977055,
+    "final_theta_deg": 0.04674559311245927
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 75,
+    "success": false,
+    "balanced_fraction": 0.12,
+    "longest_balance_s": 0.16,
+    "max_arm_deg": 102.42143198387076,
+    "final_theta_deg": 49.11769598351144
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 25.001137187936152,
+    "final_theta_deg": 0.11168919896054456
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 21.871288159239406,
+    "final_theta_deg": 0.11587404575000274
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 23.639138473245776,
+    "final_theta_deg": 0.2484889155586035
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 38,
+    "success": false,
+    "balanced_fraction": 0.13157894736842105,
+    "longest_balance_s": 0.1,
+    "max_arm_deg": 101.43127148518609,
+    "final_theta_deg": -26.36696585002387
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 25.60601779423932,
+    "final_theta_deg": 0.646266941925115
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 20.92827636963137,
+    "final_theta_deg": -0.25761699248513936
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 49.354061818503936,
+    "final_theta_deg": -0.40975972833148944
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 65,
+    "success": false,
+    "balanced_fraction": 0.15384615384615385,
+    "longest_balance_s": 0.2,
+    "max_arm_deg": 101.58597649592512,
+    "final_theta_deg": -80.9791864404
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 31,
+    "success": false,
+    "balanced_fraction": 0.0,
+    "longest_balance_s": 0.0,
+    "max_arm_deg": 100.6824476499419,
+    "final_theta_deg": -147.92453996689943
+  },
+  {
+    "stop_reason": "arm_guard",
+    "samples": 31,
+    "success": false,
+    "balanced_fraction": 0.03225806451612903,
+    "longest_balance_s": 0.02,
+    "max_arm_deg": 104.03268638151003,
+    "final_theta_deg": -140.34297957453197
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 48.81189986594751,
+    "final_theta_deg": -0.01860998035088809
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 22.97175399745051,
+    "final_theta_deg": 0.743733097961346
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 22.898955827082485,
+    "final_theta_deg": 0.3695261460287164
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 24.508642836732726,
+    "final_theta_deg": -0.8904082254543113
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 23.950850014543228,
+    "final_theta_deg": -0.08855339451480476
+  },
+  {
+    "stop_reason": "duration",
+    "samples": 750,
+    "success": true,
+    "balanced_fraction": 1.0,
+    "longest_balance_s": 15.0,
+    "max_arm_deg": 62.643113624274186,
+    "final_theta_deg": 0.06259832682857218
+  }
+]

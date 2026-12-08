@@ -1,0 +1,8 @@
+{
+  "id": "ilqr/verification_upright_16",
+  "algorithm": "ilqr",
+  "group": "ilqr_verification",
+  "start": "upright",
+  "seed": 16,
+  "duration": 20.0
+}
